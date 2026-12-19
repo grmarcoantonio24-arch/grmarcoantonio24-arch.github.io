@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PYDAM Estructuras Metálicas</title>
+<meta name="claude:search" content="Sitio web de una empresa de estructuras metálicas con portafolio de proyectos: techumbres escolares, pérgolas, arcos, puentes y edificios. Se navega por servicios, se filtran proyectos por categoría con galería de fotos y se arma una solicitud de cotización por WhatsApp. Estilo oscuro industrial con fotografía de obra y acento naranja.">
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf);font-display:swap}
+@font-face{font-family:DM;src:url(fonts/DMSans.ttf);font-weight:100 1000;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121315);--soft:light-dark(#f4f2ee,#1b1c1f);--ink:light-dark(#17181a,#eeece8);--mute:light-dark(#5b6168,#a3a7ad);--line:light-dark(#dedad3,#2c2e32);--dark:#141517;--acc:#e07a1f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 DM,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-transform:uppercase}
+h2{font-size:clamp(32px,5vw,52px)}img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}.k{color:var(--acc);font-weight:600;font-size:14px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;font:600 16px DM,sans-serif}
+.btn.o{background:transparent;border-color:currentColor}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff}
+nav .w{display:flex;align-items:center;gap:24px;height:64px}
+nav .lg{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Anton;font-size:22px;letter-spacing:.03em}
+nav .lg img{width:38px}nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1;color:var(--acc)}nav .btn{min-height:40px;padding:0 16px}
+@media(max-width:820px){nav ul{display:none}nav .btn{margin-left:auto}}
+.hero{position:relative;background:var(--dark);color:#fff;min-height:min(86vh,760px);display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,21,23,.94),rgba(20,21,23,.6) 55%,rgba(20,21,23,.15)),linear-gradient(0deg,rgba(20,21,23,.8),transparent 50%)}
+.hero .w{position:relative;z-index:2;width:100%;padding-top:80px;padding-bottom:64px}
+.hero h1{font-size:clamp(44px,8vw,96px);max-width:11ch}.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:36em;opacity:.88;margin:18px 0 28px}.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2)}
+.stats b{display:block;font-family:Anton;font-size:34px;font-weight:400;color:var(--acc);line-height:1.1}.stats span{font-size:14px;opacity:.8}
+</style>
+<nav><div class="w"><a class="lg" href="#inicio"><img src="img/logo-light.png" alt="">PYDAM</a>
+<ul><li><a href="#servicios">Servicios</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#taller">Taller</a></li><li><a href="#contacto">Contacto</a></li></ul>
+<a class="btn" href="#contacto">Cotizar</a></div></nav>
+<header class="hero" id="inicio"><img src="img/pergola-cuautla-0.jpg" alt="Pérgola metálica sobre alberca en Cuautla">
+<div class="w"><div class="k">Estructuras metálicas · Chimalhuacán, Estado de México</div>
+<h1>Estructuras de acero <em>hechas para durar</em></h1>
+<p>Diseñamos, fabricamos en taller propio y montamos techumbres, pérgolas, arcos, puentes y estructuras para escuelas, espacios públicos y comercios.</p>
+<div class="cta"><a class="btn" href="https://wa.me/525656144688" target="_blank" rel="noopener">Cotizar por WhatsApp</a><a class="btn o" href="#proyectos">Ver proyectos</a></div>
+<div class="stats"><div><b>16</b><span>proyectos en este portafolio</span></div><div><b>4</b><span>estados: Edo. Méx., Puebla, Morelos y SLP</span></div><div><b>100%</b><span>fabricación en taller propio</span></div></div></div></header>
+
+<style>
+.sec{padding:88px 0}.hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:44px}
+.hd p{color:var(--mute);margin:0;max-width:34em}@media(max-width:760px){.hd{grid-template-columns:minmax(0,1fr)}}
+.svc{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px}
+.svc li{border-top:2px solid var(--ink);padding:20px 0 28px}.svc h3{font-size:24px;margin-bottom:8px}.svc p{margin:0;color:var(--mute)}
+.steps{background:var(--dark);color:#fff}.steps .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0}
+.steps div{padding:40px 28px 44px;border-left:1px solid rgba(255,255,255,.14)}.steps div:first-child{border-left:0;padding-left:0}
+.steps b{font-family:Anton;font-weight:400;font-size:26px;text-transform:uppercase;display:block;margin-bottom:6px}.steps b span{color:var(--acc)}.steps p{margin:0;opacity:.78}
+@media(max-width:600px){.steps div{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+</style>
+<section class="sec" id="servicios"><div class="w"><div class="hd"><div><div class="k">Servicios</div><h2>Todo el proceso, con un solo equipo</h2></div>
+<p>Desde la cotización hasta el último tornillo. Fabricamos cada pieza en nuestro taller y la montamos en obra con personal propio.</p></div>
+<ul class="svc"><li><h3>Techumbres y cubiertas</h3><p>Arcotechos, cubiertas de lámina y techumbres de gran claro para escuelas, canchas y patios.</p></li><li><h3>Estructuras para edificios</h3><p>Columnas, trabes, entrepisos y armaduras para edificios públicos y comerciales.</p></li><li><h3>Pérgolas y cubiertas especiales</h3><p>Pérgolas en acero con cristal, membrana o vegetación para terrazas y albercas.</p></li><li><h3>Arcos y elementos monumentales</h3><p>Arcos de identidad y estructuras de acceso fabricados a la medida.</p></li><li><h3>Puentes peatonales</h3><p>Puentes colgantes y pasarelas metálicas, incluso en zonas de difícil acceso.</p></li><li><h3>Soportería industrial</h3><p>Soportes y tubería para instalaciones de aire acondicionado y servicios.</p></li></ul></div></section>
+<section class="steps"><div class="w">
+<div><b><span>→</span> Cotización</b><p>Visitamos o revisamos tu proyecto, medimos y te entregamos una propuesta clara.</p></div>
+<div><b><span>→</span> Fabricación</b><p>Corte, armado y soldadura de cada elemento en nuestro taller en Chimalhuacán.</p></div>
+<div><b><span>→</span> Montaje</b><p>Traslado, izado y montaje en sitio, incluso en maniobras nocturnas o zonas de difícil acceso.</p></div>
+</div></section>
+
+<style>
+#proyectos{background:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px DM,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px}
+.card{all:unset;cursor:pointer;display:block;background:var(--bg);border-radius:6px;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.card:focus-visible{outline:3px solid var(--acc)}.card .im{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.card:hover img{transform:scale(1.04)}
+.card .im span{position:absolute;left:12px;top:12px;background:rgba(20,21,23,.85);color:#fff;font-size:13px;padding:4px 10px;border-radius:3px}
+.card .tx{padding:16px 18px 20px}.card h3{font-size:22px}.card p{margin:6px 0 0;color:var(--mute);font-size:14px}
+</style>
+<section class="sec" id="proyectos"><div class="w"><div class="hd"><div><div class="k">Portafolio</div><h2>Proyectos realizados</h2></div>
+<p>Escuelas, espacios públicos, pérgolas, arcos y puentes construidos por PYDAM. Toca un proyecto para ver su galería.</p></div>
+<div class="chips" id="chips"></div><div class="grid" id="grid"></div></div></section>
+
+<style>
+.tal{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.mos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}.mos img:first-child{grid-column:span 2;aspect-ratio:16/9}
+.tal ul{padding:0;list-style:none;margin:24px 0 0}.tal li{padding:12px 0;border-top:1px solid var(--line)}.tal li b{display:block}
+@media(max-width:820px){.tal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="taller"><div class="w tal"><div class="mos"><img src="img/taller-1.jpg" alt="Armadura en el taller"><img src="img/taller-0.jpg" alt=""><img src="img/taller-3.jpg" alt=""></div>
+<div><div class="k">Nuestras instalaciones</div><h2>Taller de fabricación propio</h2>
+<p style="color:var(--mute)">Todas las piezas se fabrican en nuestro taller antes de salir a obra. Así controlamos la calidad de cada soldadura y los tiempos de entrega.</p>
+<ul><li><b>Dirección</b>Prol. Moctezuma 72, Chimalhuacán, Méx. C.P. 56338</li><li><b>Visitas</b>Con cita previa</li></ul></div></div></section>
+
+<style>
+#contacto{background:var(--dark);color:#fff}.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.ct h2 em{font-style:normal;color:var(--acc)}.ct .info{display:grid;gap:22px;margin-top:32px}.ct .info small{display:block;color:var(--acc);font-weight:600;font-size:14px}
+.ct .info a{display:block;text-decoration:none;font-size:18px;overflow-wrap:anywhere}.ct .info a:hover{color:var(--acc)}
+form{background:#1e1f22;padding:28px;border-radius:6px;display:grid;gap:14px}label{display:grid;gap:6px;font-size:14px;opacity:.9}
+input,select,textarea{font:16px DM,sans-serif;padding:12px 14px;border-radius:4px;border:1px solid #3a3c41;background:#141517;color:#fff;min-height:48px}
+textarea{min-height:110px;resize:vertical}form .btn{width:100%}form small{opacity:.6;font-size:13px}
+@media(max-width:820px){.ct{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0d0e0f;color:#9a9ea4;font-size:14px;padding:28px 0}footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}footer img{width:34px}
+</style>
+<section class="sec" id="contacto"><div class="w ct"><div><div class="k">Contacto</div><h2>Cotiza tu <em>proyecto</em></h2>
+<p style="opacity:.8;max-width:30em">Cuéntanos qué necesitas y te preparamos una cotización sin compromiso, con atención directa de Marco Antonio García.</p>
+<div class="info"><div><small>Teléfono / WhatsApp</small><a href="https://wa.me/525656144688" target="_blank" rel="noopener">56 5614 4688</a><a href="https://wa.me/525656144882" target="_blank" rel="noopener">56 5614 4882</a></div><div><small>Correo</small><a href="mailto:garciasmg@live.com.mx">garciasmg@live.com.mx</a><a href="mailto:grmarcoantonio24@gmail.com">grmarcoantonio24@gmail.com</a></div><div><small>Taller</small>Prol. Moctezuma 72, Chimalhuacán, Méx. 56338</div></div></div>
+<form id="f"><label>Nombre<input id="fn" autocomplete="name" required></label>
+<label>Tipo de proyecto<select id="ft"><option>Techumbre / arcotecho</option><option>Pérgola</option><option>Estructura para edificio</option><option>Arco o elemento monumental</option><option>Puente peatonal</option><option>Otro</option></select></label>
+<label>Ubicación de la obra<input id="fu" placeholder="Municipio, estado"></label>
+<label>Descripción<textarea id="fd" placeholder="Medidas aproximadas, uso, fechas…"></textarea></label>
+<button class="btn" type="submit">Enviar por WhatsApp</button><small>Se abrirá WhatsApp con tu mensaje listo para enviar.</small><a id="fl" class="btn o" style="display:none" target="_blank" rel="noopener">Abrir WhatsApp</a></form></div></section>
+<footer><div class="w"><span style="display:flex;gap:10px;align-items:center"><img src="img/logo-light.png" alt="">PYDAM · Estructuras metálicas</span><span>© 2026 Marco Antonio García</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;width:min(1100px,100vw);max-height:100vh;background:var(--bg);color:var(--ink);border-radius:8px}dialog::backdrop{background:rgba(0,0,0,.82)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#000}.gal img{flex:0 0 100%;width:100%;height:min(62vh,620px);object-fit:contain;scroll-snap-align:center}
+.dg{padding:20px 24px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start}.dg h3{font-size:30px}.dg p{margin:8px 0 0;color:var(--mute)}
+.nv{display:flex;gap:8px}.nv button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.x{position:absolute;right:12px;top:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:22px;cursor:pointer}
+</style>
+<dialog id="dlg"><button class="x" id="dx" aria-label="Cerrar">×</button><div class="gal" id="gal"></div>
+<div class="dg"><div><div class="k" id="dc"></div><h3 id="dn"></h3><p id="dl"></p><p id="dd"></p></div><div class="nv"><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Siguiente">›</button></div></div></dialog>
+
+<script>
+{
+const P=[{"id": "sec516", "n": "Secundaria 516", "c": "Educación", "l": "Chimalhuacán, Estado de México", "d": "Techumbre de gran claro con armaduras metálicas para plaza cívica y patio escolar, cubriendo la superficie de uso diario de los alumnos.", "img": ["sec516-0.jpg", "sec516-1.jpg", "sec516-2.jpg", "sec516-3.jpg"]}, {"id": "benito", "n": "Secundaria Benito Juárez", "c": "Educación", "l": "Chimalhuacán, Estado de México", "d": "Cubierta metálica con armaduras curvas y lámina para el área de patio, fabricada en taller y montada en sitio.", "img": ["benito-1.jpg", "benito-0.jpg", "benito-2.jpg", "benito-3.jpg"]}, {"id": "primaria", "n": "Primaria Antón S. Makarenko", "c": "Educación", "l": "Los Reyes, Estado de México", "d": "Techumbre arqueada de lámina sobre estructura de acero, con cimentación, columnas y montaje realizados por nuestro equipo.", "img": ["primaria-0.jpg", "primaria-1.jpg", "primaria-2.jpg", "primaria-3.jpg", "primaria-4.jpg"]}, {"id": "preescolar", "n": "Preescolar David Alfaro Siqueiros", "c": "Educación", "l": "Los Reyes, Estado de México", "d": "Cubierta arqueada para patio de preescolar, adaptada al terreno y a las escaleras de acceso del plantel.", "img": ["preescolar-3.jpg", "preescolar-0.jpg", "preescolar-1.jpg", "preescolar-2.jpg"]}, {"id": "estudiante", "n": "Casa del Estudiante", "c": "Educación", "l": "Nezahualcóyotl, Estado de México", "d": "Estructura metálica para tragaluz y domo central, con anillos y arcos rolados a la medida.", "img": ["estudiante-0.jpg", "estudiante-1.jpg", "estudiante-2.jpg"]}, {"id": "deportivo", "n": "Deportivo Geo Beta 2", "c": "Deportivo", "l": "Chicoloapan, Estado de México", "d": "Techumbres arqueadas de gran claro para canchas deportivas, desde el levantamiento de columnas hasta la colocación de lámina.", "img": ["deportivo-0.jpg", "deportivo-1.jpg", "deportivo-2.jpg", "deportivo-3.jpg"]}, {"id": "auditorio", "n": "Auditorio", "c": "Espacios públicos", "l": "Tecomatlán, Puebla", "d": "Estructura principal de acero para auditorio: columnas, trabes y armaduras de cubierta para un recinto de gran escala.", "img": ["auditorio-0.jpg", "auditorio-1.jpg", "auditorio-2.jpg", "auditorio-3.jpg"]}, {"id": "cultura", "n": "Casa de la Cultura", "c": "Espacios públicos", "l": "Puebla, Puebla", "d": "Estructura metálica de varios niveles con marcos, entrepisos y elementos circulares para un edificio cultural.", "img": ["cultura-0.jpg", "cultura-1.jpg", "cultura-2.jpg", "cultura-3.jpg"]}, {"id": "mercado", "n": "Mercado Municipal", "c": "Espacios públicos", "l": "Chimalhuacán, Estado de México", "d": "Estructura de acero de dos niveles para mercado municipal, integrada a la fachada y a los acabados del inmueble.", "img": ["mercado-2.jpg", "mercado-0.jpg", "mercado-1.jpg"]}, {"id": "aviario", "n": "Aviario", "c": "Espacios públicos", "l": "Chimalhuacán, Estado de México", "d": "Estructura piramidal y cubiertas metálicas para aviario, con geometría especial y trabajo en altura.", "img": ["aviario-0.jpg", "aviario-1.jpg", "aviario-2.jpg", "aviario-3.jpg"]}, {"id": "puente", "n": "Puente Colgante", "c": "Puentes y arcos", "l": "Tempexquistle, Tecomatlán, Puebla", "d": "Puente peatonal colgante con torres, cables y piso metálico, construido en zona de difícil acceso.", "img": ["puente-0.jpg", "puente-1.jpg", "puente-2.jpg"]}, {"id": "magdalena", "n": "Arco de Identidad Magdalena Atlicpac", "c": "Puentes y arcos", "l": "Los Reyes, La Paz, Estado de México", "d": "Arco monumental de acceso fabricado en taller, trasladado e izado con grúa sobre la vialidad.", "img": ["magdalena-0.jpg", "magdalena-1.jpg", "magdalena-2.jpg", "magdalena-3.jpg", "magdalena-4.jpg"]}, {"id": "sansebastian", "n": "Arco de Identidad San Sebastián", "c": "Puentes y arcos", "l": "Los Reyes, La Paz, Estado de México", "d": "Arco de identidad con torres de acero y estructura superior, montado en maniobra nocturna para no afectar el tránsito.", "img": ["sansebastian-0.jpg", "sansebastian-1.jpg", "sansebastian-2.jpg", "sansebastian-3.jpg", "sansebastian-4.jpg"]}, {"id": "pergola-cuautla", "n": "Pérgola para alberca", "c": "Pérgolas", "l": "Cuautla, Morelos", "d": "Pérgola de diseño orgánico con estructura metálica y cubierta tensada, siguiendo la forma de la alberca.", "img": ["pergola-cuautla-0.jpg", "pergola-cuautla-1.jpg", "pergola-cuautla-2.jpg", "pergola-cuautla-3.jpg"]}, {"id": "pergola-slp", "n": "Pérgola para terraza", "c": "Pérgolas", "l": "San Luis Potosí", "d": "Pérgola en azotea con estructura de acero y cubierta de cristal, pensada para terraza de restaurante.", "img": ["pergola-slp-0.jpg", "pergola-slp-1.jpg", "pergola-slp-2.jpg", "pergola-slp-3.jpg"]}, {"id": "tuberia", "n": "Tubería para aire acondicionado — Liverpool", "c": "Industrial", "l": "Proyecto comercial", "d": "Fabricación y montaje de soportería y tubería Victaulic para sistema de aire acondicionado de tienda departamental.", "img": ["tuberia-0.jpg", "tuberia-2.jpg", "tuberia-3.jpg"]}];
+const cats=["Todos",...new Set(P.map(p=>p.c))];let cur="Todos";
+const $=i=>document.getElementById(i);
+const chips=()=>$("chips").innerHTML=cats.map(c=>`<button aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join("");
+const grid=()=>$("grid").innerHTML=P.filter(p=>cur==="Todos"||p.c===cur).map(p=>`<button class="card" data-id="${p.id}"><div class="im"><img loading="lazy" src="img/${p.img[0]}" alt="${p.n}"><span>${p.c}</span></div><div class="tx"><h3>${p.n}</h3><p>${p.l}</p></div></button>`).join("");
+chips();grid();
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;chips();grid();});
+const dlg=$("dlg"),gal=$("gal");
+$("grid").addEventListener("click",e=>{const b=e.target.closest(".card");if(!b)return;const p=P.find(x=>x.id===b.dataset.id);
+gal.innerHTML=p.img.map(s=>`<img src="img/${s}" alt="${p.n}">`).join("");$("dc").textContent=p.c;$("dn").textContent=p.n;$("dl").textContent=p.l;$("dd").textContent=p.d;
+dlg.showModal();gal.scrollLeft=0;});
+const step=d=>gal.scrollBy({left:d*gal.clientWidth,behavior:"smooth"});
+$("pv").onclick=()=>step(-1);$("nx").onclick=()=>step(1);$("dx").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+addEventListener("claude:export",e=>e.detail.setRows("#grid",P.map(p=>({Proyecto:p.n,Categoría:p.c,Ubicación:p.l,Descripción:p.d}))));
+$("f").addEventListener("submit",e=>{e.preventDefault();
+const m=`Hola, me interesa una cotización.\nNombre: ${$("fn").value}\nProyecto: ${$("ft").value}\nUbicación: ${$("fu").value}\n${$("fd").value}`;
+const u="https://wa.me/525656144688?text="+encodeURIComponent(m);const a=$("fl");a.href=u;a.style.display="flex";a.textContent="Abrir WhatsApp (56 5614 4688)";
+try{if(!window.open(u,"_blank"))throw 0}catch(_){}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
